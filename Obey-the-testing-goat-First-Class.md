@@ -5,6 +5,18 @@
 1. 安装python3 选custom install, add python3.6 to path
 2. geckodriver --version
 3. virtualenvwrapper
+
+.. _Flask: http://flask.pocoo.org
+
+.. code-block:: python
+
+    from flask import Flask, request, redirect, jsonify, session, abort
+    from wechatpy.enterprise import WeChatClient
+    import functools
+
+
+    app = Flask(__name__)
+
 4. 创建虚拟环境
 5. 在虚拟环境下安装Django和Selenium    
 ### Windows注意事项
