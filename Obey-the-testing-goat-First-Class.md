@@ -8,6 +8,8 @@
 4. 创建虚拟环境
 5. 在虚拟环境下安装Django和Selenium    
 ### Windows注意事项
+如果没有在线安装条件，可以复制安装包到本地，然后运行
+`$ pip install --no-index --find-links=/c/tdd/allpackages Django `
 待补充
 ### MacOS
 待补充
