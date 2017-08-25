@@ -5,18 +5,6 @@
 1. 安装python3 选custom install, add python3.6 to path
 2. geckodriver --version
 3. virtualenvwrapper
-
-.. _Flask: http://flask.pocoo.org
-
-.. code-block:: python
-
-    from flask import Flask, request, redirect, jsonify, session, abort
-    from wechatpy.enterprise import WeChatClient
-    import functools
-
-
-    app = Flask(__name__)
-
 4. 创建虚拟环境
 5. 在虚拟环境下安装Django和Selenium    
 ### Windows注意事项
@@ -47,6 +35,9 @@ vi最重要的命令是左右上下hjkl，这是和其他编辑器最主要的�
 * cw，在一个单词前输入cw命令，整个单词会一起被替换
 * .  点操作很强大，重复前一组操作，ue有强大的列编辑，vi用.操作基本够了。不过需要你们自己探索用法。
 * / 搜索功能，是可以用正则表达式来搜索的，在底部输入查询规则后，用n或shift+n前后定位
-掌握这些逼格已经很高了。冒号命令的用法，我就不在微信里说了，涉及到正则表达式，替换等功能，不是特别着急，可以慢慢学习
+掌握这些逼格已经很高了。冒号命令的用法，我就不在这里说了，涉及到正则表达式，替换等功能，不是特别着急，可以慢慢学习
 参考文档见：[Vim的SFDocument](https://stackoverflow.com/documentation/vim/topics)
 
+## vi和鄙视链
+
+## 为什是Python
